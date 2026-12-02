@@ -1,0 +1,2 @@
+INSERT INTO accounts(id,name,cash) VALUES ('11111111-1111-1111-1111-111111111111','Demo Trader',100000);
+INSERT INTO quotes(symbol,price) VALUES ('AAPL',200),('MSFT',400),('NVDA',150);

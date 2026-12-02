@@ -1,0 +1,5 @@
+{
+  "redis_database_fallback": "PASS",
+  "kafka_down_durable_acceptance": "PASS",
+  "recovery_settlement_and_deduplication": "PASS"
+}

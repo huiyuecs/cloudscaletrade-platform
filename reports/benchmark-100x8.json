@@ -1,0 +1,20 @@
+{
+  "orders": 100,
+  "concurrency": 8,
+  "accepted_per_second": 172.9,
+  "settled_per_second": 9.63,
+  "acceptance_latency_ms": {
+    "p50": 42.75,
+    "p95": 66.9,
+    "p99": 74.03
+  },
+  "observed_settlement_latency_ms": {
+    "p50": 8506.27,
+    "p95": 9858.04,
+    "p99": 9876.15
+  },
+  "elapsed_seconds": 10.383,
+  "cash_reconciled": true,
+  "ledger_entries": 101,
+  "scope": "single local account; settlement latency includes HTTP polling delay"
+}
