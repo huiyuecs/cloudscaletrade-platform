@@ -1,6 +1,8 @@
-target
 .git
+.venv
+__pycache__
+*.pyc
+frontend
+target
+reports
 work
-
-frontend/node_modules
-frontend/dist
