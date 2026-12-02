@@ -4,6 +4,8 @@
 
 Java 17 · Spring Boot · Apache Kafka · PostgreSQL · Redis · React · TypeScript · Docker · GitHub Actions
 
+**Backend:** [Java / Spring Boot source](src/main/java/com/cloudscaletrade/) and [Maven configuration](pom.xml). **Frontend:** [React / TypeScript source](frontend/src/). The small Python files under `scripts/` are HTTP test, benchmark, and operator clients; they do not implement or serve the backend.
+
 [Frontend demo](https://cloudscaletrade-elena-demo.goforreal-1179.chatgpt.site) · [Architecture decisions](docs/DESIGN.md) · [API reference](docs/API.md) · [中文说明](README.zh-CN.md)
 
 ## Try it
@@ -185,11 +187,10 @@ scripts/                  HTTP smoke, dependency recovery, benchmark and admin t
 monitoring/               Prometheus and provisioned Grafana configuration
 docs/                     API, design decisions and interview walkthrough
 reports/                  Dated verification evidence and UI screenshots
-legacy/analytics/         Archived earlier Python analytics prototype
 .github/workflows/ci.yml  Full-stack verification workflow
 ```
 
-The Java trading platform is the current project. The earlier FastAPI analytics prototype is preserved under `legacy/analytics/` and in Git history; its deployment manifests are not part of the trading stack.
+The Java trading platform is the current project. The earlier FastAPI analytics prototype has been removed from the current source tree and remains available in Git history. Its deployment manifests are not part of the trading stack.
 
 ## Scope and tradeoffs
 
